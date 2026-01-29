@@ -1,0 +1,36 @@
+{
+  "name": "indigosystems.health",
+  "version": "0.1.0",
+  "private": true,
+  "description": "IndigoSystems.health monorepo - Neural-Somatic OS",
+  "workspaces": [
+    "core",
+    "backend"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../dashboard && flutter pub get",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:dashboard": "cd dashboard && flutter run -d chrome --web-port=5000",
+    "start:backend": "cd backend && npm start",
+    "build:dashboard": "cd dashboard && flutter build web",
+    "test:backend": "cd backend && npm test",
+    "lint:backend": "cd backend && npm run lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Neo190877/indigosystems.health.git"
+  },
+  "keywords": [
+    "bci",
+    "eeg",
+    "biometric",
+    "neurodivergent",
+    "task-apnea",
+    "somatic-grounding",
+    "firebase",
+    "flutter",
+    "ar-hud"
+  ],
+  "author": "IndigoSystems.health",
+  "license": "UNLICENSED"
+}

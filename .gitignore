@@ -1,0 +1,278 @@
+# ==============================================================================
+# IndigoSystems.health - Comprehensive .gitignore
+# Security-First: Blocks ALL biometric data, API keys, and sensitive information
+# ==============================================================================
+
+# ==============================================================================
+# CRITICAL: BIOMETRIC DATA & HEALTH INFORMATION (HIPAA/PHI Compliance)
+# ==============================================================================
+**/biometric/**
+**/biometrics/**
+**/health-data/**
+**/patient-data/**
+**/medical-records/**
+**/eeg-data/**
+**/bci-data/**
+**/neural-data/**
+**/sleep-data/**
+**/apnea-data/**
+**/sensor-data/**
+*.edf
+*.fif
+*.set
+*.vhdr
+*.vmrk
+*.eeg
+*.bio
+*.hrm
+*.fit
+*.tcx
+*.gpx
+*_biometric_*
+*_health_*
+*_medical_*
+*_patient_*
+
+# ==============================================================================
+# API KEYS, SECRETS & CREDENTIALS
+# ==============================================================================
+.env
+.env.*
+!.env.example
+!.env.template
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+secrets/
+secrets.*
+credentials/
+credentials.*
+*_credentials_*
+*_secrets_*
+*_keys_*
+api-keys.*
+api_keys.*
+service-account*.json
+firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+
+# Firebase
+.firebase/
+.firebaserc
+firebase-debug.log*
+firestore-debug.log*
+firestore.indexes.json
+firestore.rules
+storage.rules
+database.rules.json
+
+# ==============================================================================
+# BACKEND (Node.js)
+# ==============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+.yarn-integrity
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.vuepress/dist
+
+# Logs
+logs/
+*.log
+
+# ==============================================================================
+# FLUTTER/DART WEB DASHBOARD
+# ==============================================================================
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter_assets/
+*.iml
+*.js_
+*.js.deps
+*.js.map
+.metadata
+
+# Coverage
+coverage/
+*.lcov
+
+# ==============================================================================
+# INTEGRATIONS
+# ==============================================================================
+# Even Realities SDK
+**/even-realities/**/*.key
+**/even-realities/config/*.json
+**/even-realities/credentials/
+
+# ResMed API
+**/resmed/**/*.key
+**/resmed/config/*.json
+**/resmed/credentials/
+**/resmed-data/**
+
+# ==============================================================================
+# IDE & EDITORS
+# ==============================================================================
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# IntelliJ / Android Studio
+.idea/
+*.iws
+*.ipr
+*.iml
+.gradle/
+local.properties
+*.swp
+*.swo
+*~
+
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# ==============================================================================
+# OPERATING SYSTEM
+# ==============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ==============================================================================
+# TEMPORARY & CACHE FILES
+# ==============================================================================
+*.tmp
+*.temp
+*.cache
+*.bak
+*.backup
+*.swp
+*.swo
+tmp/
+temp/
+cache/
+.cache/
+
+# ==============================================================================
+# TESTING & DEVELOPMENT
+# ==============================================================================
+# Test coverage
+.nyc_output/
+coverage/
+*.coverage
+.coverage.*
+htmlcov/
+
+# Debug
+debug/
+*.debug
+.debugger/
+
+# ==============================================================================
+# DOCUMENTATION (Exclude drafts, but keep published docs)
+# ==============================================================================
+**/docs/**/draft*
+**/docs/**/*-draft.*
+**/docs/**/.obsidian/
+**/docs/**/*.tmp.md
+
+# ==============================================================================
+# RESEARCH & GRANTS (Sensitive Information)
+# ==============================================================================
+**/grants/submissions/**/*.pdf
+**/grants/budgets/**
+**/phd-research/**/data/**
+**/phd-research/**/participants/**
+
+# ==============================================================================
+# DEPLOYMENT & INFRASTRUCTURE
+# ==============================================================================
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+terraform.tfvars
+override.tf
+override.tf.json
+
+# Docker
+docker-compose.override.yml
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# ==============================================================================
+# MISCELLANEOUS
+# ==============================================================================
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Large files (use Git LFS if needed)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.iso

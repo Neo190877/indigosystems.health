@@ -1,0 +1,74 @@
+{
+  "nodeId": "p0001",
+  "role": "Architect",
+  "displayName": "System Architect",
+  "cognitiveProfile": {
+    "style": "systems-thinker",
+    "strengths": ["pattern-recognition", "deep-focus", "systematic-analysis"],
+    "challenges": ["task-switching", "time-perception", "hyperfocus-apnea"]
+  },
+  "neurodivergentProfile": {
+    "primaryDiagnoses": ["ADHD-combined", "ASD-traits"],
+    "accommodations": ["transition-support", "hyperfocus-monitoring", "executive-function-aids"]
+  },
+  "biometricBaseline": {
+    "cognitiveLoad": {
+      "baseline": 0.5,
+      "threshold": 0.75,
+      "alertLevel": 0.85
+    },
+    "heartRateVariability": {
+      "baseline": 65,
+      "threshold": 45,
+      "alertLevel": 35
+    },
+    "respirationRate": {
+      "baseline": 14,
+      "threshold": 10,
+      "alertLevel": 8
+    },
+    "eegProfile": {
+      "alphaBaseline": 10,
+      "betaBaseline": 18,
+      "thetaBaseline": 7
+    }
+  },
+  "somaticGroundingPreferences": {
+    "primaryModality": "visual",
+    "secondaryModality": "haptic",
+    "interventionStyle": "gentle-prompt",
+    "escalationPattern": ["visual", "haptic", "auditory"],
+    "breakSchedule": {
+      "ultradianCycle": 90,
+      "microBreak": 5,
+      "restBreak": 20
+    }
+  },
+  "integrations": {
+    "arDevice": {
+      "type": "even-realities-g2",
+      "enabled": true,
+      "hudPreferences": {
+        "position": "peripheral",
+        "opacity": 0.7,
+        "colorScheme": "amber"
+      }
+    },
+    "wearable": {
+      "type": "apple-watch",
+      "enabled": true,
+      "metrics": ["hrv", "heart-rate", "activity"]
+    },
+    "sleepDevice": {
+      "type": "resmed-airsense",
+      "enabled": true,
+      "metrics": ["apnea-events", "sleep-stages", "respiration"]
+    }
+  },
+  "caregiverNetwork": {
+    "enabled": true,
+    "primaryCaregiver": "p0002",
+    "alertThreshold": "high",
+    "shareMetrics": ["task-apnea-score", "intervention-events"]
+  }
+}

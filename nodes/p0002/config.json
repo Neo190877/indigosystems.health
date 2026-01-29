@@ -1,0 +1,69 @@
+{
+  "nodeId": "p0002",
+  "role": "Partner",
+  "displayName": "Care Partner",
+  "interface": "the-hive",
+  "caregiverProfile": {
+    "type": "partner",
+    "relationship": "primary-caregiver",
+    "carePhilosophy": "invisible-care"
+  },
+  "permissions": {
+    "viewRawBiometrics": false,
+    "viewTaskApneaScore": true,
+    "viewInterventionEvents": true,
+    "triggerGroundingProtocol": true,
+    "accessTrendData": true,
+    "communicationChannel": true
+  },
+  "notificationPreferences": {
+    "severity": {
+      "low": false,
+      "medium": false,
+      "high": true,
+      "critical": true
+    },
+    "channels": {
+      "push": true,
+      "email": false,
+      "sms": true
+    },
+    "quietHours": {
+      "enabled": true,
+      "start": "22:00",
+      "end": "08:00"
+    }
+  },
+  "hiveDashboardPreferences": {
+    "viewMode": "minimal",
+    "updateFrequency": "realtime",
+    "chartType": "trend-lines",
+    "timeRange": "24h",
+    "showPredictions": true
+  },
+  "sharedMetrics": [
+    "task-apnea-score",
+    "intervention-count",
+    "daily-summary",
+    "sleep-quality",
+    "overall-wellbeing-trend"
+  ],
+  "boundarySettings": {
+    "respectPrivacyMode": true,
+    "allowUserOverride": true,
+    "dataRetention": "30-days",
+    "anonymizeExports": true
+  },
+  "communicationSettings": {
+    "checkInReminders": {
+      "enabled": true,
+      "frequency": "daily",
+      "time": "20:00"
+    },
+    "contextualMessaging": true,
+    "emergencyContact": {
+      "enabled": true,
+      "threshold": "critical"
+    }
+  }
+}

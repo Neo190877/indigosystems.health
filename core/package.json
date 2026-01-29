@@ -1,0 +1,17 @@
+{
+  "name": "@indigosystems/core",
+  "version": "0.1.0",
+  "description": "Core Sentinel logic for IndigoSystems.health Neural-Somatic OS",
+  "main": "sentinel.js",
+  "private": true,
+  "keywords": [
+    "bci",
+    "eeg",
+    "biometric",
+    "task-apnea",
+    "neurodivergent",
+    "somatic-grounding"
+  ],
+  "author": "IndigoSystems.health",
+  "license": "UNLICENSED"
+}
